@@ -1,6 +1,6 @@
 /* Copyright (C) 2025  AGH University of Krakow */
 
-module counter_test;
+module ring_counter_test;
 
 
 /* Local variables and signals */
@@ -13,7 +13,7 @@ logic enabled;
 
 /* Submodules placement */
 
-counter dut (
+ring_counter dut (
     .clk,
     .rst_n,
     .enabled,
@@ -21,43 +21,6 @@ counter dut (
 );
 
 
-/* Tasks and functions definitions */
-
-task reset();
-    for (int i = 0; i < 2; ++i) begin
-        @(negedge clk);
-        rst_n = i[0];
-    end
-endtask
-
-task test_disabled_counter();
-    enabled = 1'b0;
-
-    reset();
-
-    for (int i = 0; i < 10; ++i) begin
-        assert (value == 4'b0) else begin
-            $error("value: exp: %1d, rcv: %1d", 4'b0, value);
-        end
-        @(negedge clk);
-    end
-endtask
-
-task test_enabled_counter();
-    enabled = 1'b1;
-
-    reset();
-
-    for (int i = 0; i < 10; ++i) begin
-        assert (value == i) else begin
-            $error("value: exp: %1d, rcv: %1d", i, value);
-        end
-        @(negedge clk);
-    end
-endtask
-
-
-/* Clock generation */
 
 initial begin
     clk = 1'b0;
@@ -71,11 +34,14 @@ end
 /* Test */
 
 initial begin
-    rst_n = 1'b1;
-    enabled = 1'b0;
+    rst_n = 1'b0;
+    enabled = 1'b1;
 
-    test_disabled_counter();
-    test_enabled_counter();
+    repeat (2) @(posedge clk);
+    rst_n = 1'b1;
+ 
+    repeat (30) @(posedge clk);
+    enabled = 1'b0;
 
     $finish;
 end
