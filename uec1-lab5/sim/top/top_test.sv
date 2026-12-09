@@ -41,6 +41,9 @@ initial begin
     rst_n = 1'b1;
 
     repeat (FULL_REFRESH_CYCLES) @(posedge clk);
+
+    repeat (10) @(negedge clk);
+
     $finish;
 end
 
