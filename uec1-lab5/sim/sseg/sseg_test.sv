@@ -1,6 +1,6 @@
 /* Copyright (C) 2025  AGH University of Krakow */
 
-module ring_counter_test;
+module sseg_test;
 
 
 /* Local variables and signals */
