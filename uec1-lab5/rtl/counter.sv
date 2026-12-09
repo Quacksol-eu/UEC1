@@ -31,12 +31,9 @@ end
 always_comb begin
     value_nxt = value;
     overflow_nxt = 1'b0;
-    if (value == (MAX_COUNT-2) && enabled) begin
-        overflow_nxt = 1'b1;
-        value_nxt = value + 1;
-    end
     if (value == (MAX_COUNT-1) && enabled) begin
         value_nxt = '0;
+        overflow_nxt = 1'b1;
     end
     else if (enabled) begin
         value_nxt = value + 1;

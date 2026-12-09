@@ -1,1 +1,1 @@
-sv work ../../rtl/sseg.sv ../../rtl/mux4_4.sv ../../rtl/hex2sseg.sv sseg_test.sv
+sv work ../../rtl/ring_counter.sv ../../rtl/sseg.sv ../../rtl/sseg_mux.sv ../../rtl/hex2sseg.sv sseg_test.sv
