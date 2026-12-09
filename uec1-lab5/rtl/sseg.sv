@@ -9,10 +9,12 @@ module sseg #(
     input logic [3:0] digit0,
     input logic [3:0] digit1,
     input logic [3:0] digit2,
-    input logic [3:0] digit3
+    input logic [3:0] digit3,
+    output logic [7:0] sseg_ca,
+    output logic [3:0] sseg_an
 );
 
-assign digit1 = 1'b1;
+assign sseg_ca[0] = 1'b1;
 
 
 endmodule
