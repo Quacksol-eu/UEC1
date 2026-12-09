@@ -12,6 +12,7 @@ module sseg #(
     input logic [3:0] digit3
 );
 
+assign digit1 = 1'b1;
 
 
 endmodule
