@@ -44,8 +44,6 @@ initial begin
 
     repeat (10) @(negedge clk);
 
-    //finished
-
     $finish;
 end
 

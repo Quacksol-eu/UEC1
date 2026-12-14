@@ -8,4 +8,4 @@ Oct 19 2021
 /home/student/ksolecki/Desktop/code/uec1-lab5/rtl/sseg.sv,1796819464,systemVerilog,,/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/top.sv,,sseg,,,,,,,,
 /home/student/ksolecki/Desktop/code/uec1-lab5/rtl/sseg_mux.sv,1796818888,systemVerilog,,/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/hex2sseg.sv,,sseg_mux,,,,,,,,
 /home/student/ksolecki/Desktop/code/uec1-lab5/rtl/top.sv,1796818888,systemVerilog,,/home/student/ksolecki/Desktop/code/uec1-lab5/sim/top/top_test.sv,,top,,,,,,,,
-/home/student/ksolecki/Desktop/code/uec1-lab5/sim/top/top_test.sv,1796819464,systemVerilog,,,,top_test,,,,,,,,
+/home/student/ksolecki/Desktop/code/uec1-lab5/sim/top/top_test.sv,1797260619,systemVerilog,,,,top_test,,,,,,,,

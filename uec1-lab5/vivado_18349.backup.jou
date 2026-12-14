@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# Vivado v2021.2 (64-bit)
+# SW Build 3367213 on Tue Oct 19 02:47:39 MDT 2021
+# IP Build 3369179 on Thu Oct 21 08:25:16 MDT 2021
+# Start of session at: Mon Dec 14 17:20:42 2026
+# Process ID: 18349
+# Current directory: /home/student/ksolecki/Desktop/code/uec1-lab5
+# Command line: vivado build/fpga/sseg_basys3.xpr
+# Log file: /home/student/ksolecki/Desktop/code/uec1-lab5/vivado.log
+# Journal file: /home/student/ksolecki/Desktop/code/uec1-lab5/vivado.jou
+# Running On: cadence36, OS: Linux, CPU Frequency: 3830.859 MHz, CPU Physical cores: 4, Host memory: 16720 MB
+#-----------------------------------------------------------
+start_gui
+open_project build/fpga/sseg_basys3.xpr
+update_compile_order -fileset sources_1
+open_run impl_1

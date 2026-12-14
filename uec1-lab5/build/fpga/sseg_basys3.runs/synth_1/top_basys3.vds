@@ -1,0 +1,247 @@
+#-----------------------------------------------------------
+# Vivado v2021.2 (64-bit)
+# SW Build 3367213 on Tue Oct 19 02:47:39 MDT 2021
+# IP Build 3369179 on Thu Oct 21 08:25:16 MDT 2021
+# Start of session at: Mon Dec 14 17:28:36 2026
+# Process ID: 25753
+# Current directory: /home/student/ksolecki/Desktop/code/uec1-lab5/build/fpga/sseg_basys3.runs/synth_1
+# Command line: vivado -log top_basys3.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_basys3.tcl
+# Log file: /home/student/ksolecki/Desktop/code/uec1-lab5/build/fpga/sseg_basys3.runs/synth_1/top_basys3.vds
+# Journal file: /home/student/ksolecki/Desktop/code/uec1-lab5/build/fpga/sseg_basys3.runs/synth_1/vivado.jou
+# Running On: cadence36, OS: Linux, CPU Frequency: 3673.828 MHz, CPU Physical cores: 4, Host memory: 16720 MB
+#-----------------------------------------------------------
+source top_basys3.tcl -notrace
+Command: synth_design -top top_basys3 -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 25968
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2717.820 ; gain = 0.000 ; free physical = 1340 ; free virtual = 13425
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'top_basys3' [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/rtl/top_basys3.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'top' [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/top.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'counter' [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/counter.sv:3]
+	Parameter MAX_COUNT bound to: 32'sb00000000000001100001101010000000 
+INFO: [Synth 8-6155] done synthesizing module 'counter' (1#1) [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/counter.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'sseg' [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/sseg.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ring_counter' [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/ring_counter.sv:3]
+	Parameter SIZE bound to: 32'sb00000000000000000000000000000100 
+	Parameter HOT_BIT bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'ring_counter' (2#1) [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/ring_counter.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'sseg_mux' [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/sseg_mux.sv:1]
+	Parameter HOT_BIT bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'sseg_mux' (3#1) [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/sseg_mux.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'hex2sseg' [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/hex2sseg.sv:1]
+INFO: [Synth 8-226] default block is never used [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/hex2sseg.sv:7]
+INFO: [Synth 8-6155] done synthesizing module 'hex2sseg' (4#1) [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/hex2sseg.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'sseg' (5#1) [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/sseg.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'top' (6#1) [/home/student/ksolecki/Desktop/code/uec1-lab5/rtl/top.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'top_basys3' (7#1) [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/rtl/top_basys3.sv:1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2717.820 ; gain = 0.000 ; free physical = 1081 ; free virtual = 13167
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2717.820 ; gain = 0.000 ; free physical = 2000 ; free virtual = 14086
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2717.820 ; gain = 0.000 ; free physical = 2000 ; free virtual = 14086
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2717.820 ; gain = 0.000 ; free physical = 2005 ; free virtual = 14091
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc]
+WARNING: [Vivado 12-584] No ports matched 'dp'. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:97]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:97]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'dp'. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:98]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:98]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA1'. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:126]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:126]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'JA1'. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:127]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:127]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_basys3_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_basys3_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2781.730 ; gain = 0.000 ; free physical = 1898 ; free virtual = 13984
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2781.730 ; gain = 0.000 ; free physical = 1898 ; free virtual = 13984
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1981 ; free virtual = 14067
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1981 ; free virtual = 14067
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1980 ; free virtual = 14066
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:12 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1971 ; free virtual = 14060
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   5 Input    4 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1952 ; free virtual = 14042
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1832 ; free virtual = 13922
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1829 ; free virtual = 13919
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1829 ; free virtual = 13919
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1835 ; free virtual = 13926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1835 ; free virtual = 13926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1835 ; free virtual = 13926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1835 ; free virtual = 13926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1835 ; free virtual = 13926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1835 ; free virtual = 13926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     5|
+|3     |LUT1   |     3|
+|4     |LUT4   |    13|
+|5     |LUT5   |     7|
+|6     |LUT6   |    17|
+|7     |FDCE   |    21|
+|8     |FDPE   |     3|
+|9     |IBUF   |    18|
+|10    |OBUF   |    11|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1835 ; free virtual = 13926
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 2781.730 ; gain = 0.000 ; free physical = 1888 ; free virtual = 13978
+Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 2781.730 ; gain = 63.910 ; free physical = 1888 ; free virtual = 13978
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2781.730 ; gain = 0.000 ; free physical = 1889 ; free virtual = 13980
+INFO: [Netlist 29-17] Analyzing 5 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 6 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2781.730 ; gain = 0.000 ; free physical = 1914 ; free virtual = 14005
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: 8e013c98
+INFO: [Common 17-83] Releasing license: Synthesis
+30 Infos, 5 Warnings, 4 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:28 ; elapsed = 00:00:27 . Memory (MB): peak = 2781.730 ; gain = 64.031 ; free physical = 2117 ; free virtual = 14207
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+INFO: [Common 17-1381] The checkpoint '/home/student/ksolecki/Desktop/code/uec1-lab5/build/fpga/sseg_basys3.runs/synth_1/top_basys3.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file top_basys3_utilization_synth.rpt -pb top_basys3_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 17:29:15 2026...

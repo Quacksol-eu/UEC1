@@ -1,0 +1,127 @@
+/*
+
+Xilinx Vivado v2021.2 (64-bit) [Major: 2021, Minor: 2]
+SW Build: 3367213 on Tue Oct 19 02:47:39 MDT 2021
+IP Build: 3369179 on Thu Oct 21 08:25:16 MDT 2021
+
+Process ID (PID): 31893
+License: Customer
+Mode: GUI Mode
+
+Current time: 	Mon Dec 14 16:59:23 CET 2026
+Time zone: 	Central European Standard Time (Europe/Warsaw)
+
+OS: CentOS Linux release 7.9.2009 (Core)
+OS Version: 3.10.0-1160.119.1.el7.x86_64
+OS Architecture: amd64
+Available processors (cores): 8
+
+Display: 0
+Screen size: 1920x1080
+Screen resolution (DPI): 100
+Available screens: 2
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+Scale size: 12
+
+Java version: 	11.0.11 64-bit
+Java home: 	/home_local/Xilinx/Vivado/2021.2/tps/lnx64/jre11.0.11_9
+Java executable: 	/home_local/Xilinx/Vivado/2021.2/tps/lnx64/jre11.0.11_9/bin/java
+Java arguments: 	[-Dsun.java2d.pmoffscreen=false, -Dhttps.protocols=TLSv1,TLSv1.1,TLSv1.2, -Dsun.java2d.xrender=false, -Djdk.gtk.version=2, -Dsun.java2d.uiScale.enabled=false, -Xverify:none, -Dswing.aatext=true, -XX:-UsePerfData, -Djdk.map.althashing.threshold=512, -XX:StringTableSize=4072, --add-opens=java.base/java.nio=ALL-UNNAMED, --add-opens=java.desktop/sun.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.tree=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED, --add-opens=java.desktop/javax.swing.plaf.synth=ALL-UNNAMED, --add-opens=java.desktop/com.sun.awt=ALL-UNNAMED, --add-opens=java.desktop/sun.awt.X11=ALL-UNNAMED, -XX:NewSize=60m, -XX:MaxNewSize=60m, -Xms256m, -Xmx3072m, -Xss5m, -Xrs]
+Java initial memory (-Xms): 	256 MB
+Java maximum memory (-Xmx):	 3 GB
+
+
+User name: 	ksolecki
+User home directory: /home/student/ksolecki
+User working directory: /home/student/ksolecki/Desktop/code/uec1-lab5
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /home_local/Xilinx/Vivado
+HDI_APPROOT: /home_local/Xilinx/Vivado/2021.2
+RDI_DATADIR: /home_local/Xilinx/Vivado/2021.2/data
+RDI_BINDIR: /home_local/Xilinx/Vivado/2021.2/bin
+
+Vivado preferences file: /student/ksolecki/.Xilinx/Vivado/2021.2/vivado.xml
+Vivado preferences directory: /student/ksolecki/.Xilinx/Vivado/2021.2/
+Vivado layouts directory: /home/student/ksolecki/.Xilinx/Vivado/2021.2/data/layouts
+PlanAhead jar file: 	/home_local/Xilinx/Vivado/2021.2/lib/classes/planAhead.jar
+Vivado log file: 	/home/student/ksolecki/Desktop/code/uec1-lab5/vivado.log
+Vivado journal file: 	/home/student/ksolecki/Desktop/code/uec1-lab5/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-31893-cadence36
+
+Xilinx Environment Variables
+----------------------------
+XILINX: /home_local/Xilinx/Vivado/2021.2/ids_lite/ISE
+XILINXD_LICENSE_FILE: 2100@192.168.0.214
+XILINX_DSP: /home_local/Xilinx/Vivado/2021.2/ids_lite/ISE
+XILINX_HLS: /home_local/Xilinx/Vitis_HLS/2021.2
+XILINX_PLANAHEAD: /home_local/Xilinx/Vivado/2021.2
+XILINX_VITIS: 
+XILINX_VIVADO: /home_local/Xilinx/Vivado/2021.2
+XILINX_VIVADO_HLS: /home_local/Xilinx/Vivado/2021.2
+
+
+GUI allocated memory:	308 MB
+GUI max memory:		3,072 MB
+Engine allocated memory: 5,856 MB
+
+Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// Opening Vivado Project: build/fpga/sseg_basys3.xpr. Version: Vivado v2021.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: FLOW_ADDED
+// Tcl Message: open_project build/fpga/sseg_basys3.xpr 
+// HMemoryUtils.trashcanNow. Engine heap size: 5,866 MB. GUI used memory: 54 MB. Current time: 12/14/26, 4:59:24 PM CET
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_FAILED
+// TclEventType: RUN_STATUS_CHANGE
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_DASHBOARD_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_DASHBOARD_GADGET_NEW
+// TclEventType: PROJECT_DASHBOARD_GADGET_CHANGE
+// TclEventType: PROJECT_NEW
+// Tcl Message: open_project build/fpga/sseg_basys3.xpr 
+// Tcl Message: INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/student/ksolecki/Desktop/code/uec1-lab5/build/fpga/sseg_basys3.gen/sources_1'. 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 85 MB (+86209kb) [00:00:19]
+// [Engine Memory]: 5,913 MB (+6049012kb) [00:00:19]
+// WARNING: HEventQueue.dispatchEvent() is taking  4939 ms.
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home_local/Xilinx/Vivado/2021.2/data/ip'. 
+// [GUI Memory]: 108 MB (+20257kb) [00:00:22]
+// Tcl Message: open_project: Time (s): cpu = 00:00:26 ; elapsed = 00:00:14 . Memory (MB): peak = 7788.121 ; gain = 75.223 ; free physical = 1260 ; free virtual = 14403 
+// Project name: sseg_basys3; location: /home/student/ksolecki/Desktop/code/uec1-lab5/build/fpga; part: xc7a35tcpg236-1
+dismissDialog("Open Project"); // bA
+// [GUI Memory]: 117 MB (+3927kb) [00:00:28]
+// TclEventType: FILE_SET_CHANGE
+// TclEventType: DG_GRAPH_STALE
+// Tcl Message: update_compile_order -fileset sources_1 
+selectButton(PAResourceQtoS.RunGadget_SHOW_ERROR, "3 errors"); // g
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+// HMemoryUtils.trashcanNow. Engine heap size: 5,951 MB. GUI used memory: 61 MB. Current time: 12/14/26, 4:59:44 PM CET
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Implementation, Write Bitstream, [Vivado 12-1345] Error(s) found during DRC. Bitgen not run.. ]", 6, false); // ah
+selectButton(PAResourceQtoS.RunGadget_SHOW_ERROR_AND_CRITICAL_WARNING_MESSAGES, "13 critical warnings"); // g
+// Run Command: PAResourceCommand.PACommandNames_MESSAGE_WINDOW
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Common 17-55] 'set_property' expects at least one object. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:50]. ]", 1, true); // ah - Node
+selectTree(PAResourceItoN.MsgTreePanel_MESSAGE_VIEW_TREE, "[, Synthesis, [Common 17-55] 'set_property' expects at least one object. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:50]. , [Common 17-55] 'set_property' expects at least one object. [/home/student/ksolecki/Desktop/code/uec1-lab5/fpga/constraints/top_basys3.xdc:51]. ]", 2, false, false, false, false, false, true); // ah - Double Click
